@@ -74,6 +74,9 @@ export default function Home() {
         <a href="https://wa.me/233559772884" target="_blank">
           CONTACT US ON WHATSAPP
         </a>
+        <a href="mailto:trhevan9890@gmail.com" className="email-link">
+  trhevan9890@gmail.com
+</a>
         <small>© 2026 TRHEVAN. ALL RIGHTS RESERVED.</small>
       </footer>
 
